@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogo da Cobra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Jogo da Cobra</h1>
+
+    <dl class="placar">
+      <div><dt>Pontos</dt><dd id="pontos">0</dd></div>
+      <div><dt>Nível</dt><dd id="nivel">1</dd></div>
+      <div><dt>Recorde</dt><dd id="recorde">0</dd></div>
+    </dl>
+
+    <div class="tabuleiro">
+      <canvas id="tela" width="480" height="480" aria-label="Tabuleiro do jogo"></canvas>
+      <div id="mensagem" class="mensagem" role="status">
+        <h2 id="titulo">Pronto para jogar?</h2>
+        <p id="detalhe">Coma, cresça e não bata em nada.</p>
+        <button id="iniciar" type="button">Jogar (Enter)</button>
+      </div>
+    </div>
+
+    <p class="ajuda">Use as setas ou W A S D para mover a cobra.</p>
+  </main>
+
+  <script src="logica.js"></script>
+  <script src="jogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: #f3f8f4;
+  color: #2f4538;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  /* Limita também pela altura, para o tabuleiro caber sem rolagem. */
+  width: min(480px, 100%, max(240px, 100vh - 230px));
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin-bottom: 12px;
+}
+
+.placar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.placar div {
+  flex: 1;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid #d5e4d9;
+  border-radius: 8px;
+}
+
+.placar dt {
+  font-size: 0.8rem;
+  color: #587062;
+}
+
+.placar dd {
+  font-size: 1.4rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabuleiro {
+  position: relative;
+  border: 2px solid #b5cfbd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mensagem {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  background: rgb(255 255 255 / 85%);
+}
+
+.mensagem[hidden] {
+  display: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #2f7d4f;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #276a43;
+}
+
+button:focus-visible {
+  outline: 3px solid #8fcfa8;
+  outline-offset: 2px;
+}
+
+.ajuda {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #587062;
+}
